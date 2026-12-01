@@ -1,0 +1,202 @@
+/* =========================================================
+   Volunteer portal: My Impact, opportunities, My Path.
+   ========================================================= */
+.linklike { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-align: start; cursor: pointer }
+.linklike:hover { color: var(--moss); text-decoration: underline; text-underline-offset: 4px }
+.dh { font-family: var(--f-body); font-size: 16px; font-weight: 600; margin-bottom: 8px }
+.dim { opacity: .3 }
+
+/* ---------- Impact hero: the night of the site carried into the product ---------- */
+.impact-hero { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 22px 32px; align-items: center; padding: clamp(22px, 3vw, 34px); margin-bottom: 26px; border-radius: 30px 8px; color: var(--cream); overflow: hidden; isolation: isolate;
+  background: radial-gradient(70% 120% at 50% -30%, rgba(167, 215, 186, .38), transparent 60%), linear-gradient(160deg, #1E7A4C, #0F3B26) }
+.impact-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: repeating-linear-gradient(100deg, transparent 0 80px, rgba(167, 215, 186, .035) 80px 82px) }
+.ih-who { display: flex; align-items: center; gap: 20px; min-width: 0 }
+.ih-av { position: relative }
+.ih-av .avatar.lg { width: 92px; height: 92px; font-size: 34px; box-shadow: 0 0 0 4px rgba(167, 215, 186, .3) }
+.ih-k { font-size: 13px; color: var(--sage-2) }
+.impact-hero h1 { font-size: clamp(30px, 4vw, 48px); line-height: 1.15; margin: 2px 0 8px }
+.ih-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; color: #CBD3BD; font-size: 14.5px }
+.ih-sub > span { display: inline-flex; gap: 5px; align-items: center }
+.ih-sub .ico { width: 16px; height: 16px }
+.impact-hero .tag-forest { background: var(--sage-2); color: var(--forest) }
+.ih-next { display: flex; align-items: center; gap: 16px; text-decoration: none; padding: 14px 18px; border-radius: 20px 5px; background: rgba(242, 239, 230, .06); border: 1px solid rgba(214, 226, 190, .14); transition: background-color .3s }
+.ih-next:hover { background: rgba(242, 239, 230, .1) }
+.ih-next .ring .ring-bg { stroke: rgba(242, 239, 230, .12) }
+.ih-next .ring .ring-fg { stroke: var(--sage-2) }
+.ih-next .ring b { font-size: 18px; color: var(--cream) }
+.ih-next > span { display: grid; gap: 2px }
+.ih-next small { color: #CBD3BD; font-size: 13px }
+.ih-next .ih-rule { color: var(--sage-2) }
+.ih-kpis { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); margin: 6px 0 0; border-top: 1px solid rgba(214, 226, 190, .14); padding-top: 18px }
+.ih-kpis > div { padding-inline: 18px; border-inline-start: 1px solid rgba(214, 226, 190, .14) }
+.ih-kpis > div:first-child { padding-inline-start: 0; border: 0 }
+.ih-kpis dt { font-size: 13px; color: #CBD3BD }
+.ih-kpis dd { margin: 2px 0 0; font-family: var(--f-display); font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; line-height: 1.15 }
+.ih-kpis dd small { font-family: var(--f-body); font-size: 14px; font-weight: 400; color: #CBD3BD }
+@media (max-width: 860px) {
+  .impact-hero { grid-template-columns: 1fr }
+  .ih-kpis { grid-template-columns: repeat(2, 1fr); row-gap: 14px }
+  .ih-kpis > div:nth-child(3) { padding-inline-start: 0; border: 0 }
+}
+
+/* ---------- Opportunity rows ---------- */
+.opp-list { display: grid }
+.opp { display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: start; padding: 18px 0; border-top: 1px solid var(--rule) }
+.opp:first-child { border-top: 0; padding-top: 4px }
+.opp-main { min-width: 0; display: grid; gap: 6px }
+.opp h3 { font-size: 18.5px; font-weight: 600; line-height: 1.4 }
+.opp-flags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.opp-field { font-size: 12.5px; color: var(--fc); display: inline-flex; align-items: center; gap: 6px; font-weight: 500 }
+.opp-field::before { content: ""; width: 8px; height: 8px; background: var(--fc); border-radius: 0 80% 0 80% }
+.opp-org { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--ink-2) }
+.opp-org .ico { width: 16px; height: 16px; color: var(--moss) }
+.opp-skills { display: flex; flex-wrap: wrap; gap: 5px }
+.opp-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13.5px; color: var(--ink-2) }
+.opp-meta span { display: inline-flex; align-items: center; gap: 5px }
+.opp-meta .ico { width: 15px; height: 15px }
+.opp-meta .pts { color: var(--gold); font-weight: 500 }
+.opp-lock { display: flex; gap: 6px; align-items: flex-start; font-size: 13.5px; color: #6E5220; background: #F3EAD6; padding: 8px 12px; border-radius: var(--leaf-sm) }
+.opp-lock .ico { width: 15px; height: 15px; margin-top: 3px }
+.opp-acts { display: flex; flex-direction: column; align-items: flex-end; gap: 8px }
+.iconbtn.save { color: var(--ink-3) }
+.iconbtn.save.on { color: var(--moss) }
+.iconbtn.save.on .ico { fill: currentColor }
+.opp.is-excl .ring .ring-fg { stroke: var(--gold) }
+@media (max-width: 620px) {
+  .opp { grid-template-columns: auto 1fr; }
+  .opp-acts { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center }
+}
+
+/* ---------- Overview bits ---------- */
+.act li { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; font-size: 14.5px }
+.act .ico { color: var(--moss) }
+.act small { color: var(--ink-3); font-size: 12.5px; white-space: nowrap }
+.crit { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px }
+.crit li { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; font-size: 14.5px }
+.crit li > span { display: flex; gap: 8px; align-items: center }
+.crit li .ico { width: 17px; height: 17px; color: var(--ink-3) }
+.crit li.ok .ico { color: var(--moss) }
+.crit li .meter { grid-column: 1 / -1 }
+.crit li b { font-variant-numeric: tabular-nums; font-weight: 600 }
+.crit.wide { grid-template-columns: repeat(2, 1fr); gap: 18px 36px }
+@media (max-width: 760px) { .crit.wide { grid-template-columns: 1fr } }
+.orgchips { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px }
+.orgchips li { display: flex; align-items: center; gap: 10px; font-size: 14.5px }
+.orgchips i { width: 10px; height: 10px; background: var(--oc); border-radius: 0 80% 0 80% }
+.sug { background: linear-gradient(160deg, #EFF8F2, var(--paper-2)) }
+.sug-one { display: grid; gap: 8px; justify-items: start }
+.sug-one b { font-family: var(--f-display); font-size: 26px }
+.sug-one p { color: var(--ink-2) }
+.ai-note h2 { display: flex; gap: 8px; align-items: center }
+.ai-note h2 .ico { color: var(--sage) }
+
+/* Badges */
+.badge-strip { display: flex; flex-wrap: wrap; gap: 14px }
+.badge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px }
+.badge { display: grid; justify-items: center; text-align: center; gap: 6px; width: 76px; font-size: 12.5px }
+.badge.big { width: auto }
+.bd-ic { width: 56px; height: 62px; display: grid; place-items: center; color: #fff; background: linear-gradient(160deg, var(--sage), var(--moss-2)); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%) }
+.badge.big .bd-ic { width: 72px; height: 80px }
+.bd-ic .ico { width: 26px; height: 26px }
+.badge b { font-weight: 600; line-height: 1.3 }
+.badge small { color: var(--ink-3); font-size: 12px }
+.badge.off .bd-ic { background: var(--paper-3); color: var(--ink-3) }
+.badge.off b { color: var(--ink-3) }
+
+/* Skills */
+.skills-l li { display: grid; gap: 6px }
+.sk-top { display: flex; justify-content: space-between; gap: 10px; align-items: center }
+.sk-top b { font-size: 16px }
+.sk-bar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px }
+.sk-bar i { height: 6px; border-radius: 3px; background: var(--paper-3) }
+.sk-bar i.on { background: var(--moss) }
+.sk-pend { display: grid; gap: 4px; justify-items: start }
+
+/* Experience timeline with a living line */
+.xp-line { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 4px }
+.xp-line::before { content: ""; position: absolute; top: 10px; bottom: 10px; inset-inline-start: 120px; width: 2px; background: linear-gradient(var(--moss), var(--rule)) }
+.xp-line li { display: grid; grid-template-columns: 120px 1fr; gap: 28px; padding: 18px 0; position: relative }
+.xp-line li::before { content: ""; position: absolute; inset-inline-start: 114px; top: 26px; width: 14px; height: 14px; border-radius: 50%; background: var(--paper); border: 3px solid var(--moss) }
+.xp-when { font-size: 13.5px; color: var(--ink-2); padding-top: 4px }
+.xp-body { display: grid; gap: 6px }
+.xp-body h3 { font-size: 19px }
+.xp-out { font-size: 15.5px }
+@media (max-width: 620px) {
+  .xp-line::before { inset-inline-start: 6px }
+  .xp-line li { grid-template-columns: 1fr; gap: 6px; padding-inline-start: 32px }
+  .xp-line li::before { inset-inline-start: 0 }
+}
+
+/* Recommendations */
+.rec { margin: 0; padding: 26px; border-radius: 26px 6px; background: var(--paper-2); border: 1px solid var(--rule); display: grid; gap: 16px }
+.rec blockquote { margin: 0; font-family: var(--f-display); font-size: clamp(20px, 2.2vw, 26px); line-height: 1.5 }
+.rec blockquote::before { content: "”"; display: block; font-size: 56px; line-height: .6; color: var(--sage); margin-bottom: 10px }
+[dir="ltr"] .rec blockquote { font-family: var(--f-body); font-weight: 400 }
+[dir="ltr"] .rec blockquote::before { content: "“" }
+.rec figcaption { display: grid; gap: 4px; font-size: 14px }
+.rec figcaption > span:not(.opp-skills) { color: var(--ink-2) }
+
+/* Learning */
+.learn li { display: grid; gap: 6px }
+.ln-top { display: flex; justify-content: space-between; gap: 10px; align-items: center }
+.ln-row { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center }
+.ln-row b { font-size: 13.5px; font-variant-numeric: tabular-nums }
+
+/* Portfolio */
+.pf-head { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 18px }
+.pf-acts { display: flex; gap: 8px; flex-wrap: wrap }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px }
+.pf { position: relative; display: grid; gap: 8px; align-content: start; min-height: 200px; padding: 22px; border-radius: 22px 5px; border: 1px solid var(--rule); background: var(--paper-2); overflow: hidden }
+.pf::before { content: ""; position: absolute; inset-inline-end: -40px; top: -40px; width: 120px; height: 120px; border-radius: 0 80% 0 80%; background: var(--lichen); opacity: .6 }
+.pf > * { position: relative }
+.pf-kind { font-size: 12.5px; color: var(--moss) }
+.pf h3 { font-size: 19px }
+.pf .tag { justify-self: start; margin-top: auto }
+
+/* ---------- Discovery ---------- */
+.disc { display: grid; grid-template-columns: 290px 1fr; gap: 32px; align-items: start }
+.filters { position: sticky; top: calc(var(--top-h) + 16px); display: grid; gap: 4px; max-height: calc(100svh - var(--top-h) - 32px); overflow: auto; padding-inline-end: 6px; scrollbar-width: thin }
+.filters .search { position: relative; margin-bottom: 12px }
+.filters .search .ico { position: absolute; inset-inline-start: 12px; top: 50%; translate: 0 -50%; color: var(--ink-3) }
+.filters .search .input { padding-inline-start: 40px }
+.filters .chips .chip { font-size: 13.5px; padding: 5px 11px }
+.togs { display: grid; gap: 8px; margin: 6px 0 10px }
+.disc-res { min-width: 0 }
+.count { font-size: 14px; color: var(--ink-2); margin-bottom: 8px }
+.bucket { margin-bottom: 34px }
+.bk-h { padding: 14px 0 6px; border-bottom: 2px solid var(--ink); margin-bottom: 4px }
+.bk-h h2 { font-size: clamp(24px, 2.6vw, 32px) }
+.bk-h h2 sup { font-family: var(--f-body); font-size: 13px; font-weight: 400; color: var(--ink-3); margin-inline-start: 6px }
+.bk-h p { color: var(--ink-2); font-size: 14.5px }
+.bucket.b1 .bk-h { border-color: var(--gold) }
+.disc-res .skel { margin-bottom: 12px }
+@media (max-width: 900px) {
+  .disc { grid-template-columns: 1fr; gap: 18px }
+  .filters { position: static; max-height: none; overflow: visible; padding: 16px; border: 1px solid var(--rule); border-radius: var(--r-l); background: var(--paper-2) }
+}
+
+/* ---------- My path ---------- */
+.path-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 26px; align-items: start; margin-bottom: 26px }
+.path-cycle { position: sticky; top: calc(var(--top-h) + 20px); padding: 26px; border-radius: 30px 8px; background: radial-gradient(120% 80% at 50% 0%, rgba(167, 215, 186, .3), rgba(22, 48, 31, .92) 55%, #0F3B26); color: var(--cream); display: grid; gap: 12px }
+.cy-cap { text-align: center; color: #CBD3BD; font-size: 14px }
+.lvcard { padding: 22px; border-radius: 22px 5px; border: 1px solid var(--rule); background: var(--paper-2); display: grid; gap: 8px }
+.lvcard.now { border: 2px solid var(--forest); box-shadow: var(--shadow) }
+.lvcard.past { opacity: .75 }
+.lv-h { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap }
+.lv-n { font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums }
+.lv-h h2 { font-size: 28px }
+.lv-does { margin: 4px 0 0; padding-inline-start: 18px; display: grid; gap: 3px; font-size: 14.5px }
+.lv-does li::marker { color: var(--sage) }
+.lv-flex { display: flex; gap: 8px; color: var(--moss); font-size: 14px; background: var(--lichen); padding: 10px 12px; border-radius: var(--leaf-sm) }
+.lv-flex .ico { width: 17px; height: 17px; margin-top: 3px }
+.promo .promo-pct { font-family: var(--f-display); font-size: 34px; color: var(--moss) }
+.promo-rule { display: flex; gap: 8px; margin-top: 20px; font-size: 14px; color: var(--ink-2) }
+.promo-rule .ico { color: var(--moss); margin-top: 3px }
+.promo-acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px }
+@media (max-width: 960px) { .path-grid { grid-template-columns: 1fr } .path-cycle { position: static } }
+
+/* The cycle on light pages keeps the night styling from site.css */
+.path-cycle .cy-track { fill: none; stroke: rgba(242, 239, 230, .14); stroke-width: 2 }
+
+/* My path without the cycle diagram (it lives on the homepage): the level cards take the full width */
+.path-grid.solo { grid-template-columns: minmax(0, 1fr) }

@@ -1,0 +1,237 @@
+/* =========================================================
+   MIRAS — Organization portal
+   Editorial rows and rules on warm paper; forest for emphasis.
+   ========================================================= */
+.o-page .page-head h1 { margin-top: 8px }
+.o-page h1[tabindex="-1"]:focus { outline: none }
+.o-org { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-2) }
+.o-org .ico { width: 18px; height: 18px }
+.o-h3 { font-size: 15px; font-weight: 600; margin: 22px 0 10px }
+
+/* ---------- Dashboard ---------- */
+.o-kpis { display: grid; grid-template-columns: repeat(4, 1fr); border-block: 1px solid var(--rule); margin-bottom: 26px }
+.o-kpis .stat { padding: 18px 22px; text-decoration: none; border-inline-start: 1px solid var(--rule); transition: background-color .25s }
+.o-kpis .stat:first-child { border-inline-start: 0; padding-inline-start: 0 }
+.o-kpis .stat:hover { background: var(--paper-2) }
+.o-kpis .stat:first-child:hover { background: none }
+.o-kpis .stat b { color: var(--forest) }
+.o-opps > li { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: start }
+.o-opp-t b { display: block; font-weight: 600; font-size: 16.5px; line-height: 1.4 }
+.o-opp-meta { font-size: 13.5px; color: var(--ink-2) }
+.o-opp-tags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end }
+.o-opp-fill { display: grid; gap: 6px; font-size: 13px; color: var(--ink-2); grid-column: 1 }
+.o-opps .btn-quiet { grid-column: 2; grid-row: 2; align-self: end }
+.o-mini { display: flex; align-items: center; gap: 10px }
+.o-mini .tag { flex-shrink: 0 }
+.o-person { display: flex; align-items: center; gap: 10px; border: 0; background: none; padding: 0; text-align: start; min-width: 0; flex: 1 }
+.o-person > span:last-child { display: grid; min-width: 0 }
+.o-person b { font-weight: 500; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.o-person small { font-size: 12.5px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.o-person:hover b { color: var(--moss) }
+.o-pct { font-weight: 600; color: var(--moss-2); font-size: 14px }
+.o-quick { display: grid; background: var(--forest); color: var(--cream); border-radius: 26px 6px; overflow: hidden }
+.o-quick a { display: flex; align-items: center; gap: 14px; padding: 18px 22px; text-decoration: none; border-top: 1px solid rgba(242, 239, 230, .1); transition: background-color .25s }
+.o-quick a:first-of-type { border-top: 0 }
+.o-quick a:hover { background: var(--forest-2) }
+.o-quick a > .ico:first-child { color: var(--sage-2); width: 22px; height: 22px }
+.o-quick span { flex: 1; display: grid }
+.o-quick b { font-weight: 500 }
+.o-quick small { color: #B9C2AC; font-size: 13px }
+
+/* ---------- Create ---------- */
+.o-create { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: start }
+.o-form { min-width: 0 }
+.o-fs { border: 0; margin: 0 0 8px; padding: 0 0 22px; border-bottom: 1px solid var(--rule); min-width: 0 }
+.o-fs + .o-fs { padding-top: 22px }
+.o-fs legend { font-family: var(--f-display); font-size: 21px; font-weight: 700; padding: 0; margin-bottom: 14px; float: inline-start; width: 100% }
+.o-fs legend + * { clear: both }
+.o-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px }
+.o-off { opacity: .45 }
+.o-skills .chip { font-size: 13.5px }
+.o-jump { justify-self: start; margin-top: 4px }
+@media (min-width: 1061px) { .o-jump { display: none } }
+.field.invalid .chips { outline: 1.5px dashed var(--err); outline-offset: 6px; border-radius: 6px }
+.o-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px }
+.o-levels button { display: grid; gap: 2px; text-align: start; border: 1.5px solid var(--rule); background: var(--paper-2); border-radius: var(--r); padding: 12px 14px; transition: border-color .2s, background-color .2s, color .2s }
+.o-levels button:hover { border-color: var(--moss) }
+.o-levels button b { font-weight: 600; font-size: 15px }
+.o-levels sup { font-size: 11px; color: var(--ink-3); margin-inline-start: 3px; font-weight: 400 }
+.o-levels small { font-size: 12.5px; color: var(--ink-2); line-height: 1.45 }
+.o-levels button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: var(--cream); border-radius: var(--leaf) }
+.o-levels button[aria-pressed="true"] small, .o-levels button[aria-pressed="true"] sup { color: #B9C2AC }
+.o-excl { margin-top: 14px }
+.o-excl .lockbox { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 14px }
+.o-excl .lockbox .ico, .o-note .ico { color: var(--moss); margin-top: 2px }
+.o-pubopts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.o-pubopts label { display: flex; gap: 10px; align-items: flex-start; border: 1.5px solid var(--rule); border-radius: var(--r); padding: 12px 14px; cursor: pointer; transition: border-color .2s, background-color .2s }
+.o-pubopts label:has(input:checked) { border-color: var(--moss); background: var(--lichen) }
+.o-pubopts input { accent-color: var(--moss); margin-top: 4px }
+.o-pubopts span { display: grid }
+.o-pubopts small { color: var(--ink-2); font-size: 13px }
+.o-invcount { display: flex; gap: 6px; align-items: center; font-size: 14px; color: var(--moss-2); min-height: 1.6em; margin: 10px 0 }
+.o-invcount .ico { width: 16px; height: 16px }
+.o-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center }
+
+.o-match { position: sticky; top: calc(var(--top-h) + 18px) }
+.o-match-in { background: var(--forest); color: var(--cream); border-radius: 28px 6px; padding: 22px; max-height: calc(100svh - var(--top-h) - 40px); overflow: auto; scrollbar-width: thin; scrollbar-color: var(--forest-2) transparent }
+.o-match-head h2 { display: flex; align-items: center; gap: 8px; font-family: var(--f-body); font-size: 18px; font-weight: 600 }
+.o-match-head h2 .ico { color: var(--sage-2) }
+.o-match-head p { font-size: 12.5px; color: #B9C2AC; margin: 6px 0 16px }
+.o-match .empty { border-color: rgba(242, 239, 230, .18); color: #B9C2AC }
+.o-match .empty h3 { color: var(--cream) }
+.o-match .skel { background: rgba(242, 239, 230, .04); border-color: rgba(242, 239, 230, .1) }
+.o-match .skel i { background: linear-gradient(90deg, rgba(242, 239, 230, .08) 0, rgba(242, 239, 230, .16) 40%, rgba(242, 239, 230, .08) 80%); background-size: 300% 100% }
+.o-match-list { display: grid; gap: 12px }
+.o-thinking { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--sage-2) }
+.o-thinking .ico { animation: o-spin 2.4s linear infinite }
+@keyframes o-spin { to { rotate: 360deg } }
+.o-cand { background: rgba(242, 239, 230, .05); border: 1px solid rgba(242, 239, 230, .1); border-radius: var(--r-l); padding: 16px; display: grid; gap: 10px }
+.o-cand.top { background: rgba(167, 215, 186, .1); border-color: rgba(167, 215, 186, .35) }
+.o-cand header { display: flex; gap: 12px; align-items: center; position: relative }
+.o-cand header > div { display: grid; min-width: 0 }
+.o-cand header b { font-weight: 600; font-size: 15.5px }
+.o-cand header span { font-size: 13px; color: #B9C2AC }
+.o-cand .o-cand-meta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 12.5px }
+.o-cand .o-cand-meta .ico { width: 13px; height: 13px; color: var(--sage-2) }
+.o-cand header .o-best { position: absolute; top: -4px; inset-inline-end: 0; background: var(--sage-2); color: var(--forest); font-size: 12px; font-weight: 600 }
+.o-cand .ring .ring-bg { stroke: rgba(242, 239, 230, .12) }
+.o-cand .ring .ring-fg { stroke: var(--sage-2) }
+.o-cand .ring b { color: var(--cream); font-size: 13px }
+.o-cand .tag-moss { background: rgba(167, 215, 186, .16); color: var(--sage-2) }
+.o-lv { font-style: normal; letter-spacing: -1px; opacity: .8 }
+.o-sum { font-size: 13.5px; color: #D7DCCB; line-height: 1.6 }
+.o-cand details summary { cursor: pointer; font-size: 13.5px; color: var(--sage-2); list-style: none; display: inline-flex; align-items: center; gap: 6px }
+.o-cand details summary::-webkit-details-marker { display: none }
+.o-cand details summary::before { content: "+"; font-weight: 600 }
+.o-cand details[open] summary::before { content: "−" }
+.o-cand .why { margin-top: 8px }
+.o-cand .why li { font-size: 13px; color: #D7DCCB }
+.o-cand .why .ico { color: var(--sage-2) }
+.o-cand .why li.no .ico { color: #E3A28F }
+.o-cand-act { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.o-cand .btn-primary { background: var(--sage-2); color: var(--forest) }
+.o-cand .btn-primary:hover { background: #F7C443 }
+.o-cand .btn-sage { background: var(--cream); color: var(--forest) }
+.o-cand .btn-ghost { box-shadow: inset 0 0 0 1.5px rgba(242, 239, 230, .2); color: var(--cream) }
+.o-cand .btn-ghost[aria-pressed="true"] { background: rgba(242, 239, 230, .12) }
+.o-cand .btn-quiet { color: var(--sage-2) }
+
+/* ---------- Profile drawer ---------- */
+.o-prof-h { display: flex; gap: 16px; align-items: center; margin-bottom: 14px }
+.o-prof-h > div { display: grid; gap: 4px }
+.o-prof-n { font-family: var(--f-display); font-size: 24px; font-weight: 700 }
+.o-prof-tags { display: flex; gap: 6px; flex-wrap: wrap }
+.o-prof-sum { color: var(--ink-2); border-inline-start: 3px solid var(--sage); padding-inline-start: 12px }
+.o-skillbars { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px }
+.o-skillbars li { display: grid; grid-template-columns: 9em 1fr 6.5em; gap: 10px; align-items: center; font-size: 14px }
+.o-skillbars small { color: var(--ink-2); font-size: 12.5px }
+.o-exp { list-style: none; margin: 0; padding: 0; border-inline-start: 2px solid var(--rule) }
+.o-exp li { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0 10px; padding: 0 0 14px; padding-inline-start: 18px }
+.o-exp li::before { content: ""; position: absolute; inset-inline-start: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--moss) }
+.o-exp b { font-weight: 500 }
+.o-exp span { grid-column: 1; font-size: 13px; color: var(--ink-2) }
+.o-exp em { grid-row: 1 / span 2; grid-column: 2; font-style: normal; display: flex; align-items: center; gap: 4px; font-weight: 600; color: var(--gold) }
+.o-exp em .ico { width: 15px; height: 15px }
+.o-kv { margin: 18px 0 12px }
+.o-prof .lockbox { display: flex; gap: 8px; margin-top: 4px }
+.o-prof .hint { display: flex; gap: 6px; align-items: flex-start }
+.o-prof .hint .ico { width: 16px; height: 16px; margin-top: 3px }
+
+/* ---------- Applications ---------- */
+.o-filters { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-end; margin-bottom: 20px }
+.o-filters .field { margin: 0; min-width: min(320px, 100%) }
+.o-cnt { font-size: 12px; opacity: .7; margin-inline-start: 2px }
+.o-applist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule) }
+.o-app { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) auto; gap: 14px 26px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--rule); transition: opacity .3s }
+.o-app.st-declined { opacity: .6 }
+.o-app-who { display: flex; gap: 12px; align-items: flex-start; min-width: 0 }
+.o-app-who > div { display: grid; gap: 2px; min-width: 0 }
+.o-name { border: 0; background: none; padding: 0; font-weight: 600; font-size: 16.5px; text-align: start }
+.o-name:hover { color: var(--moss); text-decoration: underline; text-underline-offset: 4px }
+.o-app-who span { font-size: 13.5px; color: var(--ink-2) }
+.o-app-for b { color: var(--ink); font-weight: 500 }
+.o-app-score { display: flex; gap: 14px; align-items: center; min-width: 0 }
+.o-app-score .why li { font-size: 13px }
+.o-app-act { display: grid; gap: 10px; justify-items: end }
+.o-app-btns { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end }
+
+/* ---------- Teams ---------- */
+.o-team { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 22px; align-items: start }
+.o-team-main { background: var(--paper-2); border: 1px solid var(--rule); border-radius: var(--r-l); padding: 22px }
+.o-team-h { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; flex-wrap: wrap; padding-bottom: 18px; margin-bottom: 8px; border-bottom: 1px solid var(--rule) }
+.o-team-h h2 { font-size: clamp(22px, 2.6vw, 30px) }
+.o-team-h .muted { font-size: 14px }
+.o-seat { display: grid; gap: 4px; min-width: 150px }
+.o-seat b { font-family: var(--f-display); font-size: 34px; line-height: 1; color: var(--forest) }
+.o-seat b small { font-size: 18px; color: var(--ink-3) }
+.o-seat span { font-size: 13px; color: var(--ink-2) }
+.o-members > li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+.o-members .o-person { min-width: 180px }
+.o-role .select { padding: 8px 12px; font-size: 14px; width: auto; min-width: 150px }
+.o-team-main .lockbox { display: flex; gap: 8px; margin-top: 14px }
+.o-pool { border-inline-start: 3px solid var(--sage); padding-inline-start: 20px }
+.o-pool h3 { font-size: 17px; margin-bottom: 12px }
+.o-pool .rows > li { display: flex; align-items: center; gap: 10px }
+.o-pool .o-person small .tag { font-size: 11.5px; padding: 1px 8px }
+.o-poolempty { font-size: 14px; margin-bottom: 12px }
+.o-pool .hint { display: flex; align-items: center; gap: 6px; margin-top: 12px }
+
+/* ---------- Evaluate ---------- */
+.o-note { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 18px }
+.o-eval { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 24px; align-items: start }
+.o-eval-list { position: sticky; top: calc(var(--top-h) + 18px); min-width: 0 }
+.o-eval-list h3 { font-size: 16px; margin-bottom: 10px }
+.o-eval-list ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px }
+.o-eval-list button { width: 100%; display: flex; align-items: center; gap: 10px; border: 0; background: none; padding: 10px 12px; border-radius: var(--r); text-align: start; transition: background-color .2s }
+.o-eval-list button:hover { background: var(--paper-3) }
+.o-eval-list button[aria-current="true"] { background: var(--forest); color: var(--cream); border-radius: var(--leaf-sm) }
+.o-eval-list button[aria-current="true"] small { color: #B9C2AC }
+.o-eval-list button > span:not(.avatar) { flex: 1; display: grid; min-width: 0 }
+.o-eval-list b { font-weight: 500; font-size: 14.5px }
+.o-eval-list small { font-size: 12.5px; color: var(--ink-2) }
+.o-eval-list .ico { width: 16px; height: 16px; color: var(--sage) }
+.o-eval-form { padding: 26px }
+.o-eval-h { display: flex; gap: 16px; align-items: center; margin-bottom: 18px }
+.o-eval-h > div { display: grid; gap: 2px }
+.o-eval-h h2 { font-size: 26px }
+.o-eval-h .o-app-for { font-size: 14px; color: var(--ink-2) }
+.o-eval-form .lockbox { display: flex; gap: 8px; margin-bottom: 16px }
+.o-rates { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px }
+.o-rates li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--rule); flex-wrap: wrap }
+.o-rates li > span { font-weight: 500; font-size: 15px }
+.o-scale { display: flex; gap: 4px }
+.o-scale button { width: 40px; height: 40px; border: 1.5px solid var(--rule); background: var(--paper-2); border-radius: 50%; font-weight: 600; font-size: 14.5px; transition: background-color .2s, border-color .2s, color .2s, transform .2s }
+.o-scale button:hover { border-color: var(--moss) }
+.o-scale button[aria-checked="true"] { background: var(--forest); border-color: var(--forest); color: var(--cream); transform: scale(1.06) }
+.o-fs[data-f].invalid .err-msg { display: block; margin-top: 8px }
+.o-verify { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 10px }
+.o-draftbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 10px }
+.o-fs[data-f="text"].invalid .textarea { border-color: var(--err) }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1060px) {
+  .o-create, .o-team, .o-eval { grid-template-columns: 1fr }
+  .o-match, .o-eval-list { position: static }
+  .o-match-in { max-height: none }
+  .o-app { grid-template-columns: 1fr; gap: 12px }
+  .o-app-act { justify-items: start }
+  .o-app-btns { justify-content: flex-start }
+  .o-pool { border-inline-start: 0; border-top: 3px solid var(--sage); padding: 18px 0 0 }
+  .o-eval-list ul { display: flex; overflow-x: auto; scrollbar-width: none; gap: 6px; padding-bottom: 4px }
+  .o-eval-list li { flex: 0 0 auto }
+  .o-eval-list button { width: auto }
+}
+@media (max-width: 720px) {
+  .o-kpis { grid-template-columns: 1fr 1fr }
+  .o-kpis .stat:nth-child(3) { border-inline-start: 0; padding-inline-start: 0 }
+  .o-kpis .stat:nth-child(n+3) { border-top: 1px solid var(--rule) }
+  .o-row2, .o-pubopts, .o-levels { grid-template-columns: 1fr }
+  .o-opps > li { grid-template-columns: 1fr }
+  .o-opp-tags { justify-content: flex-start }
+  .o-opps .btn-quiet { grid-column: 1; grid-row: auto; justify-self: start }
+  .o-skillbars li { grid-template-columns: 1fr 5.5em; }
+  .o-skillbars li .meter { grid-column: 1 / -1; grid-row: 2 }
+  .o-app-score { align-items: flex-start }
+  .o-eval-form { padding: 18px }
+  .o-scale button { width: 36px; height: 36px }
+}

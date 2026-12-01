@@ -1,0 +1,6 @@
+{
+  "name": "مِراس | MIRAS",
+  "description": "مِراس منظومة تطوع ذكية تحوّل العطاء إلى رحلة نمو: مهارات موثّقة، خبرة حقيقية، وفرص تُصنع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
